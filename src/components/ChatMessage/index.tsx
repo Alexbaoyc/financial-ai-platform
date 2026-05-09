@@ -1,6 +1,6 @@
 import React from 'react';
-import { TrendingUp, Shield, PieChart, FileText, Globe, User, Loader2 } from 'lucide-react';
-import { Message } from '../../types';
+import { TrendingUp, Shield, PieChart, FileText, Globe, User } from 'lucide-react';
+import type { Message } from '../../types';
 import { useStore } from '../../store';
 
 interface ChatMessageProps {

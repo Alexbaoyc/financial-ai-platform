@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Send, Loader2, Trash2, Settings, MessageSquare, BarChart3, History } from 'lucide-react';
+import { Send, Loader2, Trash2, Settings, MessageSquare, BarChart3 } from 'lucide-react';
 import { useStore } from '../../store';
 import { MiniMaxApiService } from '../../services/api';
 import AgentPanel from '../AgentPanel';
@@ -15,7 +15,6 @@ const ChatInterface: React.FC = () => {
     messages,
     addMessage,
     updateMessage,
-    clearMessages,
     activeAgents,
     availableAgents,
     apiConfig,

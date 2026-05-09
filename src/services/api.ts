@@ -1,5 +1,5 @@
 // MiniMax API Service
-import { Agent, AgentResponse, ComparisonResult } from '../types';
+import type { Agent, AgentResponse, ComparisonResult } from '../types';
 
 const API_BASE_URL = 'https://api.minimax.chat';
 
@@ -46,8 +46,6 @@ export class MiniMaxApiService {
     userMessage: string,
     conversationHistory: MiniMaxMessage[] = []
   ): Promise<AgentResponse> {
-    const startTime = Date.now();
-
     try {
       const messages: MiniMaxMessage[] = [
         { role: 'system', content: agent.systemPrompt },

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { AppState, Agent, Message, ChatSession } from '../types';
+import type { AppState, Agent, Message, ChatSession } from '../types';
 
 // Financial Expert Agents
 const FINANCIAL_AGENTS: Agent[] = [
